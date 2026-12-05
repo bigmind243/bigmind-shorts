@@ -1,0 +1,4 @@
+{"id":"34_Sniffeur","badge":"ÉP. 34 · SNIFFER","title":[["LE SNIFFER :",0],["IL VOIT TOUT CE QUI",0],["PASSE SUR TON RÉSEAU",1]],
+ "src":"<BIGMIND>/Fondamentaux Réseaux/Module 4 - Composants Réseaux Informatiques/Le Sniffeur.mp4",
+ "segments":[[19.6,57.0],[140.0,170.6]],
+ "fix":{"_prompt":"Le sniffer capture le trafic réseau entre le switch et le routeur.","(?i)sneefers?|snifeur|sniffeur":"sniffer","(?i)^trafics$":"trafic"}}

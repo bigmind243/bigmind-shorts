@@ -1,0 +1,3 @@
+{"id":"36_Supernetting","badge":"ÉP. 36 · SUPERNETTING","title":[["SUPERNETTING :",0],["L'INVERSE DU",0],["SUBNETTING",1]],
+ "src":"<BIGMIND>/Fondamentaux Réseaux/Module 9 - Network Layer/IPV4 - Introduction au Supernetting.mp4","segments":[[19.8,38.4],[147.2,198.0]],
+ "fix":{"_prompt":"Supernetting, subnetting, agrégation, annonce de routes, fournisseurs d'accès internet.","(?i)^superneting$":"supernetting","(?i)^s[au]bneting$":"subnetting"}}

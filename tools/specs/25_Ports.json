@@ -1,0 +1,3 @@
+{"id":"25_Ports","badge":"ÉP. 25 · PORTS","title":[["DE 0 À 65 535 :",0],["LES 3 FAMILLES",0],["DE PORTS TCP/UDP",1]],
+ "src":"<BIGMIND>/Fondamentaux Réseaux/Module 10 - Transport Layer/Les Ports TCP et UDP.mp4","segments":[[227.6,248.6],[260.6,291.2],[295.8,322.2]],
+ "fix":{"_prompt":"Ports bien connus de 0 à 1023, ports enregistrés de 1024 à 49151, ports éphémères de 49152 à 65535. HTTPS, DNS.","(?i)^fmr$|^éfémères?$|^ephemeres?$":"éphémères","(?i)^htps$":"HTTPS"}}

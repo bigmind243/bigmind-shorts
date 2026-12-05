@@ -1,0 +1,3 @@
+{"id":"31_Half_Full_duplex","badge":"ÉP. 31 · DUPLEX","title":[["HALF OU FULL DUPLEX :",0],["SENS UNIQUE",0],["OU AUTOROUTE ?",1]],
+ "src":"<BIGMIND>/Fondamentaux Réseaux/Module 8 - Link Layer/Half et Full Duplex.mp4","segments":[[21.4,48.6],[316.0,357.2]],
+ "fix":{"_prompt":"Half duplex, full duplex, câble coaxial, switch, PC, envoyer et recevoir au même moment, autoroute.","(?i)^alef$|^alf$|^alefe$":"half","(?i)^foul$":"full"}}
