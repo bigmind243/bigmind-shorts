@@ -1,0 +1,720 @@
+[
+{
+"n": 37,
+"id": "37_SDWAN_Haute_dispo",
+"k": "S2",
+"segs": [
+[
+186.9,
+245.7
+]
+],
+"badge": "ÉP. 37 · SD-WAN",
+"title": [
+[
+"UN LIEN TOMBE ?",
+0
+],
+[
+"LE SD-WAN",
+0
+],
+[
+"CONTINUE",
+1
+]
+]
+},
+{
+"n": 38,
+"id": "38_ISE_MAB",
+"k": "I3",
+"segs": [
+[
+207.81,
+251.33
+],
+[
+345.11,
+360.05
+]
+],
+"badge": "ÉP. 38 · CISCO ISE",
+"title": [
+[
+"UNE ADRESSE MAC",
+0
+],
+[
+"NE PROUVE PAS",
+0
+],
+[
+"QUI TU ES",
+1
+]
+]
+},
+{
+"n": 39,
+"id": "39_OSPF_DR_BDR",
+"k": "O4",
+"segs": [
+[
+289.68,
+323.25
+],
+[
+333.04,
+365.22
+]
+],
+"badge": "ÉP. 39 · OSPF",
+"title": [
+[
+"DR ET BDR :",
+0
+],
+[
+"LES PORTE-PAROLE",
+0
+],
+[
+"D'OSPF",
+1
+]
+]
+},
+{
+"n": 40,
+"id": "40_ACI_Tenant",
+"k": "A3",
+"segs": [
+[
+4.75,
+49.79
+],
+[
+74.45,
+81.4
+]
+],
+"badge": "ÉP. 40 · CISCO ACI",
+"title": [
+[
+"C'EST QUOI",
+0
+],
+[
+"UN TENANT",
+0
+],
+[
+"DANS CISCO ACI ?",
+1
+]
+]
+},
+{
+"n": 41,
+"id": "41_BGP_Hijack",
+"k": "B3",
+"segs": [
+[
+74.03,
+140.41
+]
+],
+"badge": "ÉP. 41 · BGP",
+"title": [
+[
+"ON PEUT VOLER",
+0
+],
+[
+"TA SESSION BGP.",
+0
+],
+[
+"PROTÈGE-LA !",
+1
+]
+]
+},
+{
+"n": 42,
+"id": "42_AWS_Subnets",
+"k": "W1",
+"segs": [
+[
+76.32,
+84.62
+],
+[
+112.12,
+163.1
+]
+],
+"badge": "ÉP. 42 · AWS",
+"title": [
+[
+"SUBNET AWS :",
+0
+],
+[
+"PUBLIC",
+0
+],
+[
+"OU PRIVÉ ?",
+1
+]
+]
+},
+{
+"n": 43,
+"id": "43_SDWAN_BFD",
+"k": "S5",
+"segs": [
+[
+250.27,
+283.03
+],
+[
+304.01,
+327.2
+]
+],
+"badge": "ÉP. 43 · SD-WAN",
+"title": [
+[
+"BFD : LE",
+0
+],
+[
+"CARDIOGRAMME",
+0
+],
+[
+"DE TES TUNNELS",
+1
+]
+]
+},
+{
+"n": 44,
+"id": "44_Boucle_STP",
+"k": "C1",
+"segs": [
+[
+366.18,
+408.76
+],
+[
+443.31,
+468.95
+]
+],
+"badge": "ÉP. 44 · SPANNING TREE",
+"title": [
+[
+"2 CÂBLES ENTRE",
+0
+],
+[
+"2 SWITCHS :",
+0
+],
+[
+"LE PIÈGE",
+1
+]
+]
+},
+{
+"n": 45,
+"id": "45_ACI_EPG",
+"k": "A6",
+"segs": [
+[
+103.42,
+158.5
+]
+],
+"badge": "ÉP. 45 · CISCO ACI",
+"title": [
+[
+"C'EST QUOI",
+0
+],
+[
+"UN EPG",
+0
+],
+[
+"DANS CISCO ACI ?",
+1
+]
+]
+},
+{
+"n": 46,
+"id": "46_OSPF_Cout",
+"k": "O5",
+"segs": [
+[
+98.17,
+117.67
+],
+[
+243.36,
+272.88
+],
+[
+336.08,
+354.05
+]
+],
+"badge": "ÉP. 46 · OSPF",
+"title": [
+[
+"COMMENT OSPF",
+0
+],
+[
+"CHOISIT LE",
+0
+],
+[
+"MEILLEUR CHEMIN ?",
+1
+]
+]
+},
+{
+"n": 47,
+"id": "47_ISE_3_acces",
+"k": "I1",
+"segs": [
+[
+1252.4,
+1286.4
+],
+[
+1303.3,
+1333.93
+]
+],
+"badge": "ÉP. 47 · CISCO ISE",
+"title": [
+[
+"3 PORTES D'ENTRÉE",
+0
+],
+[
+"DANS LE RÉSEAU",
+0
+],
+[
+"D'ENTREPRISE",
+1
+]
+]
+},
+{
+"n": 48,
+"id": "48_SDWAN_Controleurs",
+"k": "S3",
+"segs": [
+[
+292.24,
+361.98
+]
+],
+"badge": "ÉP. 48 · SD-WAN",
+"title": [
+[
+"VMANAGE, VBOND,",
+0
+],
+[
+"VSMART :",
+0
+],
+[
+"QUI FAIT QUOI ?",
+1
+]
+]
+},
+{
+"n": 49,
+"id": "49_iBGP_Regle",
+"k": "B6",
+"segs": [
+[
+398.44,
+445.97
+],
+[
+456.6,
+460.35
+]
+],
+"badge": "ÉP. 49 · BGP",
+"title": [
+[
+"iBGP : LA RÈGLE",
+0
+],
+[
+"QUE TOUT LE MONDE",
+0
+],
+[
+"OUBLIE",
+1
+]
+]
+},
+{
+"n": 50,
+"id": "50_EtherChannel",
+"k": "C2",
+"segs": [
+[
+180.39,
+195.72
+],
+[
+209.29,
+260.05
+]
+],
+"badge": "ÉP. 50 · ETHERCHANNEL",
+"title": [
+[
+"2 CÂBLES,",
+0
+],
+[
+"UN SEUL LIEN :",
+0
+],
+[
+"ETHERCHANNEL",
+1
+]
+]
+},
+{
+"n": 51,
+"id": "51_ACI_Anycast_Gateway",
+"k": "A4",
+"segs": [
+[
+170.97,
+183.19
+],
+[
+206.15,
+257.98
+]
+],
+"badge": "ÉP. 51 · CISCO ACI",
+"title": [
+[
+"LA MÊME",
+0
+],
+[
+"PASSERELLE",
+0
+],
+[
+"SUR TOUS LES LEAFS",
+1
+]
+]
+},
+{
+"n": 52,
+"id": "52_AWS_Route_Table",
+"k": "W2",
+"segs": [
+[
+251.68,
+322.37
+]
+],
+"badge": "ÉP. 52 · AWS",
+"title": [
+[
+"ROUTE TABLE AWS :",
+0
+],
+[
+"QUI DÉCIDE OÙ VA",
+0
+],
+[
+"TON TRAFIC ?",
+1
+]
+]
+},
+{
+"n": 53,
+"id": "53_OSPF_Dead_Interval",
+"k": "O3",
+"segs": [
+[
+124.33,
+144.8
+],
+[
+162.38,
+197.88
+]
+],
+"badge": "ÉP. 53 · OSPF",
+"title": [
+[
+"4 HELLO MANQUÉS",
+0
+],
+[
+"ET OSPF",
+0
+],
+[
+"TE QUITTE",
+1
+]
+]
+},
+{
+"n": 54,
+"id": "54_ISE_Profiling",
+"k": "I3",
+"segs": [
+[
+607.95,
+667.19
+]
+],
+"badge": "ÉP. 54 · CISCO ISE",
+"title": [
+[
+"IMPRIMANTE",
+0
+],
+[
+"OU PIRATE ?",
+0
+],
+[
+"ISE ENQUÊTE",
+1
+]
+]
+},
+{
+"n": 55,
+"id": "55_SDWAN_TLOC",
+"k": "S6",
+"segs": [
+[
+7.88,
+40.91
+],
+[
+45.52,
+81.9
+]
+],
+"badge": "ÉP. 55 · SD-WAN",
+"title": [
+[
+"TLOC : LA CARTE",
+0
+],
+[
+"D'IDENTITÉ DE",
+0
+],
+[
+"TES LIENS WAN",
+1
+]
+]
+},
+{
+"n": 56,
+"id": "56_BPDU_Guard",
+"k": "C4",
+"segs": [
+[
+131.99,
+156.09
+],
+[
+206.99,
+237.78
+]
+],
+"badge": "ÉP. 56 · SPANNING TREE",
+"title": [
+[
+"BPDU GUARD :",
+0
+],
+[
+"LE GARDIEN",
+0
+],
+[
+"DE TES PORTS",
+1
+]
+]
+},
+{
+"n": 57,
+"id": "57_ACI_Contrat",
+"k": "A5",
+"segs": [
+[
+63.21,
+110.6
+]
+],
+"badge": "ÉP. 57 · CISCO ACI",
+"title": [
+[
+"SANS CONTRAT,",
+0
+],
+[
+"TES SERVEURS NE",
+0
+],
+[
+"SE PARLENT PAS",
+1
+]
+]
+},
+{
+"n": 58,
+"id": "58_BGP_Next_hop",
+"k": "B6",
+"segs": [
+[
+785.57,
+836.73
+]
+],
+"badge": "ÉP. 58 · BGP",
+"title": [
+[
+"ROUTE BGP REÇUE",
+0
+],
+[
+"MAIS INUTILISABLE :",
+0
+],
+[
+"LE NEXT-HOP",
+1
+]
+]
+},
+{
+"n": 59,
+"id": "59_OSPF_Router_ID",
+"k": "O1",
+"segs": [
+[
+7.26,
+58.18
+],
+[
+68.66,
+79.6
+]
+],
+"badge": "ÉP. 59 · OSPF",
+"title": [
+[
+"ROUTER-ID :",
+0
+],
+[
+"L'IDENTITÉ D'UN",
+0
+],
+[
+"ROUTEUR OSPF",
+1
+]
+]
+},
+{
+"n": 60,
+"id": "60_SDWAN_OMP",
+"k": "S7",
+"segs": [
+[
+62.2,
+75.4
+],
+[
+108.95,
+155.45
+]
+],
+"badge": "ÉP. 60 · SD-WAN",
+"title": [
+[
+"OMP : LE BGP",
+0
+],
+[
+"DU SD-WAN",
+0
+],
+[
+"CISCO",
+1
+]
+]
+},
+{
+"n": 61,
+"id": "61_ISE_Admin",
+"k": "I2",
+"segs": [
+[
+372.75,
+423.95
+]
+],
+"badge": "ÉP. 61 · CISCO ISE",
+"title": [
+[
+"120 ÉQUIPEMENTS,",
+0
+],
+[
+"UN SEUL CONTRÔLE",
+0
+],
+[
+"D'ACCÈS",
+1
+]
+]
+}
+]

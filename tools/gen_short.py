@@ -62,7 +62,7 @@ def overlay_png(spec, path):
     # footer
     lg = logo(150)
     im.paste(lg, (54, 1660), lg)
-    d.text((54 + lg.width + 22, 1718), "Formateur CCIE #47610", font=ImageFont.truetype(F_BLACK, 36), fill=WHITE)
+    d.text((54 + lg.width + 22, 1718), "Formateur certifié CCIE", font=ImageFont.truetype(F_BLACK, 36), fill=WHITE)
     d.text((54 + lg.width + 22, 1762), "cours complet en description", font=ImageFont.truetype(F_SEMI, 32), fill=(215, 222, 235))
     im.save(path)
 
@@ -77,7 +77,7 @@ def endcard_png(path):
     f2 = ImageFont.truetype(F_BLACK, 72)
     d.text((W / 2, 856), "UN CONCEPT RÉSEAU", font=f2, fill=WHITE, anchor="mm")
     d.text((W / 2, 948), "PAR JOUR", font=f2, fill=YELLOW, anchor="mm")
-    d.text((W / 2, 1060), "par un formateur CCIE #47610", font=ImageFont.truetype(F_BLACK, 44), fill=WHITE, anchor="mm")
+    d.text((W / 2, 1060), "par un formateur certifié CCIE", font=ImageFont.truetype(F_BLACK, 44), fill=WHITE, anchor="mm")
     lg = logo(380)
     im.paste(lg, (int(W / 2 - lg.width / 2), 1180), lg)
     d.text((W / 2, 1640), "+600 vidéos dans la Video Academy", font=ImageFont.truetype(F_BOLD, 40), fill=YELLOW, anchor="mm")
