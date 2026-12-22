@@ -21,7 +21,7 @@ META={
 "cdp":("CDP : qui est branché sur mon switch ?","Pas de schéma réseau ? Le protocole CDP te dit qui est branché sur ton switch, sur quel port et avec quelle version 🕵️","#cdp #cisco #switch #ccna #reseau"),
 "mstp":("1000 VLAN = 1000 spanning tree ? Voici MSTP","Avec PVST+, chaque VLAN a son spanning tree… et ses BPDU. MSTP règle ce problème 🌳","#mstp #stp #vlan #ccnp #reseau"),
 "cut_through":("Cut-through : le switch qui n'attend pas","En mode cut-through, le switch transmet le paquet sans attendre de l'avoir reçu en entier ⚡","#switch #switching #ethernet #ccna #reseau"),
-"ios_modes":("Cisco IOS : le mode utilisateur expliqué","Le signe « > » dans ton terminal Cisco ? C'est le mode utilisateur, et il ne permet pas grand-chose 🔐","#cisco #ios #switch #ccna #reseau"),
+"ios_modes":("Cisco IOS : le mode utilisateur expliqué","Un chevron après le nom de ton switch Cisco ? C'est le mode utilisateur, et il ne permet pas grand-chose 🔐","#cisco #ios #switch #ccna #reseau"),
 "demarrage_cisco":("Comment démarre un switch ou un routeur Cisco","ROM, bootstrap, Flash, RAM, NVRAM : voici ce qui se passe quand tu allumes un équipement Cisco 🔄","#cisco #ios #routeur #ccna #reseau"),
 "ssh":("Activer SSH sur un switch Cisco","Telnet envoie tout en clair. SSH chiffre : voici les étapes pour l'activer sur un équipement Cisco 🔒","#ssh #cisco #securite #ccna #reseau"),
 "root_bridge":("Root bridge : le chef du spanning tree","Pour casser les boucles, STP choisit d'abord un switch central : le root bridge 👑","#stp #spanningtree #switch #ccna #reseau"),
